@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《懒懒喵都市》心流体验记录 · 黄彦飞</title>
+<meta name="description" content="《懒懒喵都市》心流体验记录 — 系统策划作品集 by 黄彦飞">
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+<nav class="nav">
+  <div class="nav__inner">
+    <a class="nav__logo" href="../index.html">HYF<span>系统策划作品集</span></a>
+    <button class="nav__toggle" aria-label="菜单">&#9776;</button>
+    <ul class="nav__links">
+      <li><a href="../index.html#about"><em>01</em>关于</a></li>
+      <li><a href="../index.html#skills"><em>02</em>核心能力</a></li>
+      <li><a href="../index.html#work"><em>03</em>代表作品</a></li>
+      <li><a href="../index.html#play"><em>04</em>游戏经历</a></li>
+      <li><a href="../index.html#contact"><em>05</em>联系方式</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="page">
+  <div class="page__body">
+    <a class="page__back" href="../index.html#work">&#8592; 返回作品列表</a>
+
+    <header class="doc-head">
+      <span class="doc-head__tag tag--experience">体验分析</span>
+      <h1>《懒懒喵都市》心流体验记录</h1>
+      <p class="doc-head__desc">以玩家身份完整记录一段游玩过程的心流波动：按时间轴写下每个阶段的注意力去向、决策压力与情绪变化，再回头对照系统设计逐条解读。与拆解案互为印证：拆解案讲系统怎么设计，本记录讲玩家实际感受，两者对照可直接回答"设计意图与体验差异"类问题。</p>
+      <div class="doc-meta">
+        <span>撰写 / 2026.11 至 2026.12</span>
+        <span>体验分析 · 心流 / 节奏 / 决策</span>
+        <span>黄彦飞</span>
+      </div>
+      <p class="no-indent" style="margin-top:12px">
+        <a class="dl-link" href="../files/⑦ 懒懒喵都市心流体验记录.docx" download>⬇ 下载完整 Word 版心流体验记录</a>
+        <a class="dl-link" href="llms-teardown.html">查看配套系统拆解案 →</a>
+      </p>
+    </header>
+
+    <article class="doc">
+<h2>一．记录方法</h2>
+<p>记录方式为游玩全程按时间轴同步记笔记：每个阶段写下三件事，当时在做什么、注意力被什么牵走、情绪与压力处在什么水平。全部内容为本人实际游玩过程，决策描述均为体验结论而非推测。正文按时间顺序走一遍心流轨迹，最后归纳三条关键结论。</p>
+
+<h2>二．心流轨迹</h2>
+<div class="table-scroll"><table>
+<tr><th>阶段</th><th>体验事实</th><th>心流状态</th></tr>
+<tr><td>开局教学</td><td>引导把生成与合并讲清，第一次合成升级即时给跳字反馈</td><td>快速进入状态，目标单一明确</td></tr>
+<tr><td>早期订单</td><td>订单需求与棋盘产出基本对得上，合并链条短，交付节奏密</td><td>注意力稳定在订单与棋盘之间来回</td></tr>
+<tr><td>中段决策</td><td>棋盘渐满，开始权衡留什么、腾什么；出售按钮提供金币回收出口，但1件物品只换1金币，开局就能意识到金币价值低于体力，全程基本没有主动出售</td><td>决策压力集中在棋盘管理，回收出口形同虚设</td></tr>
+<tr><td>体力耗尽</td><td>体力花完即进度终点，没有任何可推进的事，会话在此被硬性截断</td><td>心流不是被难度打断，而是被体力闸门硬性终止</td></tr>
+</table></div>
+
+<h2>三．三条关键结论</h2>
+<div class="table-scroll"><table>
+<tr><th>观察点</th><th>体验事实</th><th>设计解读</th></tr>
+<tr><td>价值认知先行</td><td>开局即建立"金币&lt;体力"的价值排序，后续所有资源决策都以此为底</td><td>新手期隐性教学成功：玩家很快学会用体力视角评估一切产出，但也因此永久看低了金币回收</td></tr>
+<tr><td>回收出口失真</td><td>出售1件物品=1金币，与物品等级无关，全程弃用</td><td>棋盘管理少了一个合法工具，压力全压在"留格与腾格"上；回收价若随等级抬升，可把清理棋盘变成有收益的主动决策</td></tr>
+<tr><td>闸门式终止</td><td>进度与体力完全绑定，体力耗尽即无事可做，心流被硬性切断</td><td>闸门保护了日活跃与付费动机，但缺少轻量收尾动作（离线收益预告、明日目标清单）承接截断后的注意力，终止体验生硬</td></tr>
+</table></div>
+
+<h2>四．与拆解案的对照</h2>
+<p>本记录的三条结论在拆解案中都有系统层对应：价值认知对应金币与装饰币的双货币分工，回收失真对应出售出口的定价设计，闸门终止对应体力恢复（每2分钟1点）与体力直购阶梯（每日10钻、20钻、40钻逐次翻倍）。体验层看到"不想卖"，系统层看到"卖了不值"，两个视角拼在一起才是完整的设计图。这也是把记录与拆解分开成两份文档的原因：玩家感受不能代替机制分析，机制分析也不该覆盖玩家感受。</p>
+    </article>
+  </div>
+</main>
+</body>
+</html>
